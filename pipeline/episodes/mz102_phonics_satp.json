@@ -1,0 +1,811 @@
+{
+ "title": "Letter Sounds S, A, T, P | Phonics for Toddlers with Mimzi",
+ "scenes": [
+  {
+   "bg": "mz_garden",
+   "cast": [
+    {
+     "id": "mimzi_wave",
+     "x": 0.2
+    },
+    {
+     "id": "ph:S:sss:sun,snake,sock",
+     "x": 0.52,
+     "pop": true
+    },
+    {
+     "id": "teddy",
+     "x": 0.85
+    }
+   ],
+   "lines": [
+    {
+     "who": "mimzi_wave",
+     "text": "Hi friends! I'm Mimzi, and this is Teddy!"
+    },
+    {
+     "who": "teddy",
+     "text": "Hello, hello!"
+    },
+    {
+     "who": "mimzi_wave",
+     "text": "Today we'll learn the sounds of S, A, T and P. Listen carefully!"
+    }
+   ],
+   "lead": 0.44999999999999996,
+   "tail": 0.65,
+   "banner": "Letter Sounds S, A, T, P"
+  },
+  {
+   "bg": "mz_garden",
+   "cast": [
+    {
+     "id": "mimzi",
+     "x": 0.13
+    },
+    {
+     "id": "ph:S:sss:sun,snake,sock",
+     "x": 0.52,
+     "pop": true
+    },
+    {
+     "id": "teddy",
+     "x": 0.89
+    }
+   ],
+   "lines": [
+    {
+     "who": "narrator",
+     "text": "This is the letter S.",
+     "pause": 0.5
+    },
+    {
+     "who": "narrator",
+     "text": "S says sss.",
+     "pause": 0.4
+    },
+    {
+     "who": "mimzi",
+     "text": "Sss, sss!"
+    },
+    {
+     "who": "narrator",
+     "text": "Can you say sss?",
+     "pause": 1.6
+    },
+    {
+     "who": "teddy",
+     "text": "Sss!"
+    }
+   ],
+   "lead": 0.5,
+   "tail": 0.65
+  },
+  {
+   "bg": "mz_garden",
+   "cast": [
+    {
+     "id": "mimzi",
+     "x": 0.18
+    },
+    {
+     "id": "w:sun:sun",
+     "x": 0.52,
+     "pop": true
+    },
+    {
+     "id": "teddy",
+     "x": 0.85
+    }
+   ],
+   "lines": [
+    {
+     "who": "narrator",
+     "text": "Sss, sss, sun!",
+     "pause": 0.4
+    },
+    {
+     "who": "mimzi",
+     "text": "Sun starts with sss!"
+    }
+   ],
+   "lead": 0.44999999999999996,
+   "tail": 0.65
+  },
+  {
+   "bg": "mz_garden",
+   "cast": [
+    {
+     "id": "mimzi",
+     "x": 0.18
+    },
+    {
+     "id": "w:snake:snake",
+     "x": 0.52,
+     "pop": true
+    },
+    {
+     "id": "teddy",
+     "x": 0.85
+    }
+   ],
+   "lines": [
+    {
+     "who": "narrator",
+     "text": "Sss, sss, snake!",
+     "pause": 0.4
+    },
+    {
+     "who": "mimzi",
+     "text": "Snake starts with sss!"
+    }
+   ],
+   "lead": 0.44999999999999996,
+   "tail": 0.65
+  },
+  {
+   "bg": "mz_garden",
+   "cast": [
+    {
+     "id": "mimzi",
+     "x": 0.18
+    },
+    {
+     "id": "w:sock:sock",
+     "x": 0.52,
+     "pop": true
+    },
+    {
+     "id": "teddy",
+     "x": 0.85
+    }
+   ],
+   "lines": [
+    {
+     "who": "narrator",
+     "text": "Sss, sss, sock!",
+     "pause": 0.4
+    },
+    {
+     "who": "mimzi",
+     "text": "Sock starts with sss!"
+    }
+   ],
+   "lead": 0.44999999999999996,
+   "tail": 0.65
+  },
+  {
+   "bg": "mz_garden",
+   "cast": [
+    {
+     "id": "mimzi",
+     "x": 0.13
+    },
+    {
+     "id": "ph:A:aa:apple,ant",
+     "x": 0.52,
+     "pop": true
+    },
+    {
+     "id": "teddy",
+     "x": 0.89
+    }
+   ],
+   "lines": [
+    {
+     "who": "narrator",
+     "text": "This is the letter A.",
+     "pause": 0.5
+    },
+    {
+     "who": "narrator",
+     "text": "A says aa.",
+     "pause": 0.4
+    },
+    {
+     "who": "mimzi",
+     "text": "Aa, aa!"
+    },
+    {
+     "who": "narrator",
+     "text": "Can you say aa?",
+     "pause": 1.6
+    },
+    {
+     "who": "teddy",
+     "text": "Aa!"
+    }
+   ],
+   "lead": 0.5,
+   "tail": 0.65
+  },
+  {
+   "bg": "mz_garden",
+   "cast": [
+    {
+     "id": "mimzi",
+     "x": 0.18
+    },
+    {
+     "id": "w:apple:apple",
+     "x": 0.52,
+     "pop": true
+    },
+    {
+     "id": "teddy",
+     "x": 0.85
+    }
+   ],
+   "lines": [
+    {
+     "who": "narrator",
+     "text": "Aa, aa, apple!",
+     "pause": 0.4
+    },
+    {
+     "who": "mimzi",
+     "text": "Apple starts with aa!"
+    }
+   ],
+   "lead": 0.44999999999999996,
+   "tail": 0.65
+  },
+  {
+   "bg": "mz_garden",
+   "cast": [
+    {
+     "id": "mimzi",
+     "x": 0.18
+    },
+    {
+     "id": "w:ant:ant",
+     "x": 0.52,
+     "pop": true
+    },
+    {
+     "id": "teddy",
+     "x": 0.85
+    }
+   ],
+   "lines": [
+    {
+     "who": "narrator",
+     "text": "Aa, aa, ant!",
+     "pause": 0.4
+    },
+    {
+     "who": "mimzi",
+     "text": "Ant starts with aa!"
+    }
+   ],
+   "lead": 0.44999999999999996,
+   "tail": 0.65
+  },
+  {
+   "bg": "mz_garden",
+   "cast": [
+    {
+     "id": "mimzi",
+     "x": 0.13
+    },
+    {
+     "id": "ph:T:tuh:tree,turtle,tomato",
+     "x": 0.52,
+     "pop": true
+    },
+    {
+     "id": "teddy",
+     "x": 0.89
+    }
+   ],
+   "lines": [
+    {
+     "who": "narrator",
+     "text": "This is the letter T.",
+     "pause": 0.5
+    },
+    {
+     "who": "narrator",
+     "text": "T says tuh.",
+     "pause": 0.4
+    },
+    {
+     "who": "mimzi",
+     "text": "Tuh, tuh!"
+    },
+    {
+     "who": "narrator",
+     "text": "Can you say tuh?",
+     "pause": 1.6
+    },
+    {
+     "who": "teddy",
+     "text": "Tuh!"
+    }
+   ],
+   "lead": 0.5,
+   "tail": 0.65
+  },
+  {
+   "bg": "mz_garden",
+   "cast": [
+    {
+     "id": "mimzi",
+     "x": 0.18
+    },
+    {
+     "id": "w:tree:tree",
+     "x": 0.52,
+     "pop": true
+    },
+    {
+     "id": "teddy",
+     "x": 0.85
+    }
+   ],
+   "lines": [
+    {
+     "who": "narrator",
+     "text": "Tuh, tuh, tree!",
+     "pause": 0.4
+    },
+    {
+     "who": "mimzi",
+     "text": "Tree starts with tuh!"
+    }
+   ],
+   "lead": 0.44999999999999996,
+   "tail": 0.65
+  },
+  {
+   "bg": "mz_garden",
+   "cast": [
+    {
+     "id": "mimzi",
+     "x": 0.18
+    },
+    {
+     "id": "w:turtle:turtle",
+     "x": 0.52,
+     "pop": true
+    },
+    {
+     "id": "teddy",
+     "x": 0.85
+    }
+   ],
+   "lines": [
+    {
+     "who": "narrator",
+     "text": "Tuh, tuh, turtle!",
+     "pause": 0.4
+    },
+    {
+     "who": "mimzi",
+     "text": "Turtle starts with tuh!"
+    }
+   ],
+   "lead": 0.44999999999999996,
+   "tail": 0.65
+  },
+  {
+   "bg": "mz_garden",
+   "cast": [
+    {
+     "id": "mimzi",
+     "x": 0.18
+    },
+    {
+     "id": "w:tomato:tomato",
+     "x": 0.52,
+     "pop": true
+    },
+    {
+     "id": "teddy",
+     "x": 0.85
+    }
+   ],
+   "lines": [
+    {
+     "who": "narrator",
+     "text": "Tuh, tuh, tomato!",
+     "pause": 0.4
+    },
+    {
+     "who": "mimzi",
+     "text": "Tomato starts with tuh!"
+    }
+   ],
+   "lead": 0.44999999999999996,
+   "tail": 0.65
+  },
+  {
+   "bg": "mz_garden",
+   "cast": [
+    {
+     "id": "mimzi",
+     "x": 0.13
+    },
+    {
+     "id": "ph:P:puh:pig,pear,peas",
+     "x": 0.52,
+     "pop": true
+    },
+    {
+     "id": "teddy",
+     "x": 0.89
+    }
+   ],
+   "lines": [
+    {
+     "who": "narrator",
+     "text": "This is the letter P.",
+     "pause": 0.5
+    },
+    {
+     "who": "narrator",
+     "text": "P says puh.",
+     "pause": 0.4
+    },
+    {
+     "who": "mimzi",
+     "text": "Puh, puh!"
+    },
+    {
+     "who": "narrator",
+     "text": "Can you say puh?",
+     "pause": 1.6
+    },
+    {
+     "who": "teddy",
+     "text": "Puh!"
+    }
+   ],
+   "lead": 0.5,
+   "tail": 0.65
+  },
+  {
+   "bg": "mz_garden",
+   "cast": [
+    {
+     "id": "mimzi",
+     "x": 0.18
+    },
+    {
+     "id": "w:pig:pig",
+     "x": 0.52,
+     "pop": true
+    },
+    {
+     "id": "teddy",
+     "x": 0.85
+    }
+   ],
+   "lines": [
+    {
+     "who": "narrator",
+     "text": "Puh, puh, pig!",
+     "pause": 0.4
+    },
+    {
+     "who": "mimzi",
+     "text": "Pig starts with puh!"
+    }
+   ],
+   "lead": 0.44999999999999996,
+   "tail": 0.65
+  },
+  {
+   "bg": "mz_garden",
+   "cast": [
+    {
+     "id": "mimzi",
+     "x": 0.18
+    },
+    {
+     "id": "w:pear:pear",
+     "x": 0.52,
+     "pop": true
+    },
+    {
+     "id": "teddy",
+     "x": 0.85
+    }
+   ],
+   "lines": [
+    {
+     "who": "narrator",
+     "text": "Puh, puh, pear!",
+     "pause": 0.4
+    },
+    {
+     "who": "mimzi",
+     "text": "Pear starts with puh!"
+    }
+   ],
+   "lead": 0.44999999999999996,
+   "tail": 0.65
+  },
+  {
+   "bg": "mz_garden",
+   "cast": [
+    {
+     "id": "mimzi",
+     "x": 0.18
+    },
+    {
+     "id": "w:peas:peas",
+     "x": 0.52,
+     "pop": true
+    },
+    {
+     "id": "teddy",
+     "x": 0.85
+    }
+   ],
+   "lines": [
+    {
+     "who": "narrator",
+     "text": "Puh, puh, peas!",
+     "pause": 0.4
+    },
+    {
+     "who": "mimzi",
+     "text": "Peas starts with puh!"
+    }
+   ],
+   "lead": 0.44999999999999996,
+   "tail": 0.65
+  },
+  {
+   "bg": "mz_garden",
+   "cast": [
+    {
+     "id": "mimzi_wave",
+     "x": 0.3
+    },
+    {
+     "id": "teddy",
+     "x": 0.7
+    }
+   ],
+   "lines": [
+    {
+     "who": "mimzi_wave",
+     "text": "Now a sound game! Listen and guess!"
+    },
+    {
+     "who": "teddy",
+     "sfx": "clap",
+     "text": "",
+     "dur": 1.0,
+     "pause": 0.3
+    }
+   ],
+   "lead": 0.5,
+   "tail": 0.65
+  },
+  {
+   "bg": "mz_garden",
+   "cast": [
+    {
+     "id": "mimzi",
+     "x": 0.18
+    },
+    {
+     "id": "w:sock:sock",
+     "x": 0.52,
+     "pop": true
+    },
+    {
+     "id": "teddy",
+     "x": 0.85
+    }
+   ],
+   "lines": [
+    {
+     "who": "narrator",
+     "text": "What sound does sock start with?",
+     "pause": 2.4
+    },
+    {
+     "who": "mimzi",
+     "text": "Sss! Sock starts with sss!"
+    },
+    {
+     "who": "teddy",
+     "text": "Yes! Well done!"
+    }
+   ],
+   "lead": 0.5,
+   "tail": 0.65
+  },
+  {
+   "bg": "mz_garden",
+   "cast": [
+    {
+     "id": "mimzi",
+     "x": 0.18
+    },
+    {
+     "id": "w:ant:ant",
+     "x": 0.52,
+     "pop": true
+    },
+    {
+     "id": "teddy",
+     "x": 0.85
+    }
+   ],
+   "lines": [
+    {
+     "who": "narrator",
+     "text": "What sound does ant start with?",
+     "pause": 2.4
+    },
+    {
+     "who": "mimzi",
+     "text": "Aa! Ant starts with aa!"
+    },
+    {
+     "who": "teddy",
+     "text": "That's right!"
+    }
+   ],
+   "lead": 0.5,
+   "tail": 0.65
+  },
+  {
+   "bg": "mz_garden",
+   "cast": [
+    {
+     "id": "mimzi",
+     "x": 0.18
+    },
+    {
+     "id": "w:tomato:tomato",
+     "x": 0.52,
+     "pop": true
+    },
+    {
+     "id": "teddy",
+     "x": 0.85
+    }
+   ],
+   "lines": [
+    {
+     "who": "narrator",
+     "text": "What sound does tomato start with?",
+     "pause": 2.4
+    },
+    {
+     "who": "mimzi",
+     "text": "Tuh! Tomato starts with tuh!"
+    },
+    {
+     "who": "teddy",
+     "text": "Great job!"
+    }
+   ],
+   "lead": 0.5,
+   "tail": 0.65
+  },
+  {
+   "bg": "mz_garden",
+   "cast": [
+    {
+     "id": "mimzi",
+     "x": 0.18
+    },
+    {
+     "id": "w:peas:peas",
+     "x": 0.52,
+     "pop": true
+    },
+    {
+     "id": "teddy",
+     "x": 0.85
+    }
+   ],
+   "lines": [
+    {
+     "who": "narrator",
+     "text": "What sound does peas start with?",
+     "pause": 2.4
+    },
+    {
+     "who": "mimzi",
+     "text": "Puh! Peas starts with puh!"
+    },
+    {
+     "who": "teddy",
+     "text": "You got it!"
+    }
+   ],
+   "lead": 0.5,
+   "tail": 0.65
+  },
+  {
+   "bg": "mz_garden",
+   "cast": [
+    {
+     "id": "mimzi_wave",
+     "x": 0.3
+    },
+    {
+     "id": "teddy",
+     "x": 0.7
+    }
+   ],
+   "lines": [
+    {
+     "who": "narrator",
+     "text": "Let's say all our sounds together!"
+    },
+    {
+     "who": "mimzi_wave",
+     "text": "Sss, aa, tuh, puh!",
+     "pause": 0.6
+    }
+   ],
+   "lead": 0.5,
+   "tail": 0.65
+  },
+  {
+   "bg": "mz_garden",
+   "cast": [
+    {
+     "id": "mimzi_wave",
+     "x": 0.3
+    },
+    {
+     "id": "teddy",
+     "x": 0.7
+    }
+   ],
+   "lines": [
+    {
+     "who": "mimzi_wave",
+     "text": "We learned so many sounds!"
+    },
+    {
+     "who": "teddy",
+     "text": "Great job, little learner!"
+    },
+    {
+     "who": "narrator",
+     "text": "Share Mimzi with a friend, and subscribe for more learning fun!"
+    },
+    {
+     "who": "mimzi_wave",
+     "text": "Next time, let's find the odd one out! Bye bye!",
+     "pause": 1.0
+    }
+   ],
+   "lead": 0.5,
+   "tail": 0.65,
+   "fade": true
+  }
+ ],
+ "thumbnail": {
+  "text": "S A T P!",
+  "badge": "Letter Sounds",
+  "bg": "mz_garden",
+  "cast": [
+   {
+    "id": "mimzi",
+    "mouth": 2,
+    "x": 0.6
+   },
+   {
+    "id": "ph:S:sss:sun,snake,sock",
+    "scale": 0.72,
+    "x": 0.86
+   },
+   {
+    "id": "teddy",
+    "x": 0.95
+   }
+  ]
+ }
+}

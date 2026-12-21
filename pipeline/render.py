@@ -2,7 +2,7 @@
 import json, math, os, re, subprocess, sys, textwrap
 import numpy as np
 from PIL import Image, ImageDraw, ImageFont, ImageFilter
-import art, tts, mzart, mzlib, thumbnail
+import art, tts, mzart, mzlib, mzlib2, thumbnail
 COVER = 0.5  # seconds the thumbnail is shown as the opening frame
 
 FPS = 30
