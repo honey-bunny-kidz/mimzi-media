@@ -25,8 +25,11 @@ def wide(cid):
     return k in ("add", "sub", "cmp", "pat", "ord", "len", "ph", "cvc", "sort", "o", "seq") or (k == "grid" and len(cid.split(":")[1].split(",")) > 4)
 
 
+PENDING = []
+
+
 def mk(num, slug, title, desc, tags, thumb, scenes):
-    ep(100 + num, slug, title, desc, tags, thumb, scenes, review=None)
+    PENDING.append((num, slug, title, desc, tags, thumb, scenes))
 
 
 def hello(bg, banner, line, prop=None):
@@ -399,6 +402,9 @@ def ep_logic():
 
 
 ep_maths(); ep_phonics(); ep_logic()
+exec(open("ext10.py").read())
+for (num, slug, title, desc, tags, thumb, scenes) in PENDING:
+    ep(100 + num, slug, title, desc, tags, thumb, extend(num, scenes), review=None)
 EPS.sort(key=lambda e: e["num"])
 day0 = datetime.date(2026, 12, 21)
 meta = []

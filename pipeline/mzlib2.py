@@ -347,6 +347,13 @@ def make_card2(pid, h):
         im, d = _canvas(W, H, (255, 150, 60, 255))
         n = len(letters)
         cx0 = 420 if pic else W / 2 - 5
+        if n == 1 and not pic:
+            l = letters[0]
+            col = BORDER[ord(l[0]) % 6] + (255,)
+            d.rounded_rectangle([W / 2 - 340, 150, W / 2 + 330, 620], 50, fill=col, outline=DARK, width=12)
+            f = _font(420)
+            d.text((W / 2 - 5 - f.getlength(l.upper() + l) / 2, 150), l.upper() + l, font=f, fill=WHITE, stroke_width=10, stroke_fill=DARK)
+            letters = []
         for i, l in enumerate(letters):
             x = cx0 + (i - (n - 1) / 2) * 230
             col = BORDER[(ord(l[0]) + i) % 6] + (255,)

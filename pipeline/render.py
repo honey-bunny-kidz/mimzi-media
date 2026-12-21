@@ -466,7 +466,7 @@ def render(ep_path, out_path, vertical=False):
     else:
         ff = subprocess.Popen(["ffmpeg", "-loglevel", "error", "-y", "-f", "rawvideo", "-pix_fmt", "rgb24", "-s", f"{W}x{H}",
                            "-r", str(FPS), "-i", "-", "-i", out_path + ".wav", "-c:v", "libx264", "-preset", "veryfast",
-                           "-crf", os.environ.get("HB_CRF", "21"), "-pix_fmt", "yuv420p", "-c:a", "aac", "-b:a", "160k",
+                           "-crf", os.environ.get("HB_CRF", "30"), "-pix_fmt", "yuv420p", "-c:a", "aac", "-b:a", "96k",
                            "-af", "loudnorm=I=-16:TP=-1.5", "-shortest", "-movflags", "+faststart", out_path],
                           stdin=subprocess.PIPE)
     ground = 0.74 if vertical else 0.86
