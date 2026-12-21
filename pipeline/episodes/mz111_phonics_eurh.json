@@ -1,0 +1,780 @@
+{
+ "title": "Letter Sounds E, U, R, H | Phonics for Toddlers with Mimzi",
+ "scenes": [
+  {
+   "bg": "mz_garden",
+   "cast": [
+    {
+     "id": "mimzi_wave",
+     "x": 0.2
+    },
+    {
+     "id": "ph:E:eh:egg,elephant",
+     "x": 0.52,
+     "pop": true
+    },
+    {
+     "id": "teddy",
+     "x": 0.85
+    }
+   ],
+   "lines": [
+    {
+     "who": "mimzi_wave",
+     "text": "Hi friends! I'm Mimzi, and this is Teddy!"
+    },
+    {
+     "who": "teddy",
+     "text": "Hello, hello!"
+    },
+    {
+     "who": "mimzi_wave",
+     "text": "Today we'll learn the sounds of E, U, R and H. Listen carefully!"
+    }
+   ],
+   "lead": 0.44999999999999996,
+   "tail": 0.65,
+   "banner": "Letter Sounds E, U, R, H"
+  },
+  {
+   "bg": "mz_garden",
+   "cast": [
+    {
+     "id": "mimzi",
+     "x": 0.13
+    },
+    {
+     "id": "ph:E:eh:egg,elephant",
+     "x": 0.52,
+     "pop": true
+    },
+    {
+     "id": "teddy",
+     "x": 0.89
+    }
+   ],
+   "lines": [
+    {
+     "who": "narrator",
+     "text": "This is the letter E.",
+     "pause": 0.5
+    },
+    {
+     "who": "narrator",
+     "text": "E says eh.",
+     "pause": 0.4
+    },
+    {
+     "who": "mimzi",
+     "text": "Eh, eh!"
+    },
+    {
+     "who": "narrator",
+     "text": "Can you say eh?",
+     "pause": 1.6
+    },
+    {
+     "who": "teddy",
+     "text": "Eh!"
+    }
+   ],
+   "lead": 0.5,
+   "tail": 0.65
+  },
+  {
+   "bg": "mz_garden",
+   "cast": [
+    {
+     "id": "mimzi",
+     "x": 0.18
+    },
+    {
+     "id": "w:egg:egg",
+     "x": 0.52,
+     "pop": true
+    },
+    {
+     "id": "teddy",
+     "x": 0.85
+    }
+   ],
+   "lines": [
+    {
+     "who": "narrator",
+     "text": "Eh, eh, egg!",
+     "pause": 0.4
+    },
+    {
+     "who": "mimzi",
+     "text": "Egg starts with eh!"
+    }
+   ],
+   "lead": 0.44999999999999996,
+   "tail": 0.65
+  },
+  {
+   "bg": "mz_garden",
+   "cast": [
+    {
+     "id": "mimzi",
+     "x": 0.18
+    },
+    {
+     "id": "w:elephant:elephant",
+     "x": 0.52,
+     "pop": true
+    },
+    {
+     "id": "teddy",
+     "x": 0.85
+    }
+   ],
+   "lines": [
+    {
+     "who": "narrator",
+     "text": "Eh, eh, elephant!",
+     "pause": 0.4
+    },
+    {
+     "who": "mimzi",
+     "text": "Elephant starts with eh!"
+    }
+   ],
+   "lead": 0.44999999999999996,
+   "tail": 0.65
+  },
+  {
+   "bg": "mz_garden",
+   "cast": [
+    {
+     "id": "mimzi",
+     "x": 0.13
+    },
+    {
+     "id": "ph:U:uh:umbrella,balloon=up",
+     "x": 0.52,
+     "pop": true
+    },
+    {
+     "id": "teddy",
+     "x": 0.89
+    }
+   ],
+   "lines": [
+    {
+     "who": "narrator",
+     "text": "This is the letter U.",
+     "pause": 0.5
+    },
+    {
+     "who": "narrator",
+     "text": "U says uh.",
+     "pause": 0.4
+    },
+    {
+     "who": "mimzi",
+     "text": "Uh, uh!"
+    },
+    {
+     "who": "narrator",
+     "text": "Can you say uh?",
+     "pause": 1.6
+    },
+    {
+     "who": "teddy",
+     "text": "Uh!"
+    }
+   ],
+   "lead": 0.5,
+   "tail": 0.65
+  },
+  {
+   "bg": "mz_garden",
+   "cast": [
+    {
+     "id": "mimzi",
+     "x": 0.18
+    },
+    {
+     "id": "w:umbrella:umbrella",
+     "x": 0.52,
+     "pop": true
+    },
+    {
+     "id": "teddy",
+     "x": 0.85
+    }
+   ],
+   "lines": [
+    {
+     "who": "narrator",
+     "text": "Uh, uh, umbrella!",
+     "pause": 0.4
+    },
+    {
+     "who": "mimzi",
+     "text": "Umbrella starts with uh!"
+    }
+   ],
+   "lead": 0.44999999999999996,
+   "tail": 0.65
+  },
+  {
+   "bg": "mz_garden",
+   "cast": [
+    {
+     "id": "mimzi",
+     "x": 0.18
+    },
+    {
+     "id": "w:balloon:up",
+     "x": 0.52,
+     "pop": true
+    },
+    {
+     "id": "teddy",
+     "x": 0.85
+    }
+   ],
+   "lines": [
+    {
+     "who": "narrator",
+     "text": "Uh, uh, up!",
+     "pause": 0.4
+    },
+    {
+     "who": "mimzi",
+     "text": "Up starts with uh!"
+    }
+   ],
+   "lead": 0.44999999999999996,
+   "tail": 0.65
+  },
+  {
+   "bg": "mz_garden",
+   "cast": [
+    {
+     "id": "mimzi",
+     "x": 0.13
+    },
+    {
+     "id": "ph:R:rrr:rabbit,rainbow,rocket",
+     "x": 0.52,
+     "pop": true
+    },
+    {
+     "id": "teddy",
+     "x": 0.89
+    }
+   ],
+   "lines": [
+    {
+     "who": "narrator",
+     "text": "This is the letter R.",
+     "pause": 0.5
+    },
+    {
+     "who": "narrator",
+     "text": "R says rrr.",
+     "pause": 0.4
+    },
+    {
+     "who": "mimzi",
+     "text": "Rrr, rrr!"
+    },
+    {
+     "who": "narrator",
+     "text": "Can you say rrr?",
+     "pause": 1.6
+    },
+    {
+     "who": "teddy",
+     "text": "Rrr!"
+    }
+   ],
+   "lead": 0.5,
+   "tail": 0.65
+  },
+  {
+   "bg": "mz_garden",
+   "cast": [
+    {
+     "id": "mimzi",
+     "x": 0.18
+    },
+    {
+     "id": "w:rabbit:rabbit",
+     "x": 0.52,
+     "pop": true
+    },
+    {
+     "id": "teddy",
+     "x": 0.85
+    }
+   ],
+   "lines": [
+    {
+     "who": "narrator",
+     "text": "Rrr, rrr, rabbit!",
+     "pause": 0.4
+    },
+    {
+     "who": "mimzi",
+     "text": "Rabbit starts with rrr!"
+    }
+   ],
+   "lead": 0.44999999999999996,
+   "tail": 0.65
+  },
+  {
+   "bg": "mz_garden",
+   "cast": [
+    {
+     "id": "mimzi",
+     "x": 0.18
+    },
+    {
+     "id": "w:rainbow:rainbow",
+     "x": 0.52,
+     "pop": true
+    },
+    {
+     "id": "teddy",
+     "x": 0.85
+    }
+   ],
+   "lines": [
+    {
+     "who": "narrator",
+     "text": "Rrr, rrr, rainbow!",
+     "pause": 0.4
+    },
+    {
+     "who": "mimzi",
+     "text": "Rainbow starts with rrr!"
+    }
+   ],
+   "lead": 0.44999999999999996,
+   "tail": 0.65
+  },
+  {
+   "bg": "mz_garden",
+   "cast": [
+    {
+     "id": "mimzi",
+     "x": 0.18
+    },
+    {
+     "id": "w:rocket:rocket",
+     "x": 0.52,
+     "pop": true
+    },
+    {
+     "id": "teddy",
+     "x": 0.85
+    }
+   ],
+   "lines": [
+    {
+     "who": "narrator",
+     "text": "Rrr, rrr, rocket!",
+     "pause": 0.4
+    },
+    {
+     "who": "mimzi",
+     "text": "Rocket starts with rrr!"
+    }
+   ],
+   "lead": 0.44999999999999996,
+   "tail": 0.65
+  },
+  {
+   "bg": "mz_garden",
+   "cast": [
+    {
+     "id": "mimzi",
+     "x": 0.13
+    },
+    {
+     "id": "ph:H:huh:hat,horse,hen",
+     "x": 0.52,
+     "pop": true
+    },
+    {
+     "id": "teddy",
+     "x": 0.89
+    }
+   ],
+   "lines": [
+    {
+     "who": "narrator",
+     "text": "This is the letter H.",
+     "pause": 0.5
+    },
+    {
+     "who": "narrator",
+     "text": "H says huh.",
+     "pause": 0.4
+    },
+    {
+     "who": "mimzi",
+     "text": "Huh, huh!"
+    },
+    {
+     "who": "narrator",
+     "text": "Can you say huh?",
+     "pause": 1.6
+    },
+    {
+     "who": "teddy",
+     "text": "Huh!"
+    }
+   ],
+   "lead": 0.5,
+   "tail": 0.65
+  },
+  {
+   "bg": "mz_garden",
+   "cast": [
+    {
+     "id": "mimzi",
+     "x": 0.18
+    },
+    {
+     "id": "w:hat:hat",
+     "x": 0.52,
+     "pop": true
+    },
+    {
+     "id": "teddy",
+     "x": 0.85
+    }
+   ],
+   "lines": [
+    {
+     "who": "narrator",
+     "text": "Huh, huh, hat!",
+     "pause": 0.4
+    },
+    {
+     "who": "mimzi",
+     "text": "Hat starts with huh!"
+    }
+   ],
+   "lead": 0.44999999999999996,
+   "tail": 0.65
+  },
+  {
+   "bg": "mz_garden",
+   "cast": [
+    {
+     "id": "mimzi",
+     "x": 0.18
+    },
+    {
+     "id": "w:horse:horse",
+     "x": 0.52,
+     "pop": true
+    },
+    {
+     "id": "teddy",
+     "x": 0.85
+    }
+   ],
+   "lines": [
+    {
+     "who": "narrator",
+     "text": "Huh, huh, horse!",
+     "pause": 0.4
+    },
+    {
+     "who": "mimzi",
+     "text": "Horse starts with huh!"
+    }
+   ],
+   "lead": 0.44999999999999996,
+   "tail": 0.65
+  },
+  {
+   "bg": "mz_garden",
+   "cast": [
+    {
+     "id": "mimzi",
+     "x": 0.18
+    },
+    {
+     "id": "w:hen:hen",
+     "x": 0.52,
+     "pop": true
+    },
+    {
+     "id": "teddy",
+     "x": 0.85
+    }
+   ],
+   "lines": [
+    {
+     "who": "narrator",
+     "text": "Huh, huh, hen!",
+     "pause": 0.4
+    },
+    {
+     "who": "mimzi",
+     "text": "Hen starts with huh!"
+    }
+   ],
+   "lead": 0.44999999999999996,
+   "tail": 0.65
+  },
+  {
+   "bg": "mz_garden",
+   "cast": [
+    {
+     "id": "mimzi_wave",
+     "x": 0.3
+    },
+    {
+     "id": "teddy",
+     "x": 0.7
+    }
+   ],
+   "lines": [
+    {
+     "who": "mimzi_wave",
+     "text": "Now a sound game! Listen and guess!"
+    },
+    {
+     "who": "teddy",
+     "sfx": "clap",
+     "text": "",
+     "dur": 1.0,
+     "pause": 0.3
+    }
+   ],
+   "lead": 0.5,
+   "tail": 0.65
+  },
+  {
+   "bg": "mz_garden",
+   "cast": [
+    {
+     "id": "mimzi",
+     "x": 0.18
+    },
+    {
+     "id": "w:elephant:elephant",
+     "x": 0.52,
+     "pop": true
+    },
+    {
+     "id": "teddy",
+     "x": 0.85
+    }
+   ],
+   "lines": [
+    {
+     "who": "narrator",
+     "text": "What sound does elephant start with?",
+     "pause": 2.4
+    },
+    {
+     "who": "mimzi",
+     "text": "Eh! Elephant starts with eh!"
+    },
+    {
+     "who": "teddy",
+     "text": "Yes! Well done!"
+    }
+   ],
+   "lead": 0.5,
+   "tail": 0.65
+  },
+  {
+   "bg": "mz_garden",
+   "cast": [
+    {
+     "id": "mimzi",
+     "x": 0.18
+    },
+    {
+     "id": "w:balloon:up",
+     "x": 0.52,
+     "pop": true
+    },
+    {
+     "id": "teddy",
+     "x": 0.85
+    }
+   ],
+   "lines": [
+    {
+     "who": "narrator",
+     "text": "What sound does up start with?",
+     "pause": 2.4
+    },
+    {
+     "who": "mimzi",
+     "text": "Uh! Up starts with uh!"
+    },
+    {
+     "who": "teddy",
+     "text": "That's right!"
+    }
+   ],
+   "lead": 0.5,
+   "tail": 0.65
+  },
+  {
+   "bg": "mz_garden",
+   "cast": [
+    {
+     "id": "mimzi",
+     "x": 0.18
+    },
+    {
+     "id": "w:rocket:rocket",
+     "x": 0.52,
+     "pop": true
+    },
+    {
+     "id": "teddy",
+     "x": 0.85
+    }
+   ],
+   "lines": [
+    {
+     "who": "narrator",
+     "text": "What sound does rocket start with?",
+     "pause": 2.4
+    },
+    {
+     "who": "mimzi",
+     "text": "Rrr! Rocket starts with rrr!"
+    },
+    {
+     "who": "teddy",
+     "text": "Great job!"
+    }
+   ],
+   "lead": 0.5,
+   "tail": 0.65
+  },
+  {
+   "bg": "mz_garden",
+   "cast": [
+    {
+     "id": "mimzi",
+     "x": 0.18
+    },
+    {
+     "id": "w:hen:hen",
+     "x": 0.52,
+     "pop": true
+    },
+    {
+     "id": "teddy",
+     "x": 0.85
+    }
+   ],
+   "lines": [
+    {
+     "who": "narrator",
+     "text": "What sound does hen start with?",
+     "pause": 2.4
+    },
+    {
+     "who": "mimzi",
+     "text": "Huh! Hen starts with huh!"
+    },
+    {
+     "who": "teddy",
+     "text": "You got it!"
+    }
+   ],
+   "lead": 0.5,
+   "tail": 0.65
+  },
+  {
+   "bg": "mz_garden",
+   "cast": [
+    {
+     "id": "mimzi_wave",
+     "x": 0.3
+    },
+    {
+     "id": "teddy",
+     "x": 0.7
+    }
+   ],
+   "lines": [
+    {
+     "who": "narrator",
+     "text": "Let's say all our sounds together!"
+    },
+    {
+     "who": "mimzi_wave",
+     "text": "Eh, uh, rrr, huh!",
+     "pause": 0.6
+    }
+   ],
+   "lead": 0.5,
+   "tail": 0.65
+  },
+  {
+   "bg": "mz_garden",
+   "cast": [
+    {
+     "id": "mimzi_wave",
+     "x": 0.3
+    },
+    {
+     "id": "teddy",
+     "x": 0.7
+    }
+   ],
+   "lines": [
+    {
+     "who": "mimzi_wave",
+     "text": "We learned so many sounds!"
+    },
+    {
+     "who": "teddy",
+     "text": "Great job, little learner!"
+    },
+    {
+     "who": "narrator",
+     "text": "Share Mimzi with a friend, and subscribe for more learning fun!"
+    },
+    {
+     "who": "mimzi_wave",
+     "text": "Next time, let's sort by colour! Bye bye!",
+     "pause": 1.0
+    }
+   ],
+   "lead": 0.5,
+   "tail": 0.65,
+   "fade": true
+  }
+ ],
+ "thumbnail": {
+  "text": "E U R H!",
+  "badge": "Letter Sounds",
+  "bg": "mz_garden",
+  "cast": [
+   {
+    "id": "mimzi",
+    "mouth": 2,
+    "x": 0.6
+   },
+   {
+    "id": "ph:E:eh:egg,elephant",
+    "scale": 0.72,
+    "x": 0.86
+   },
+   {
+    "id": "teddy",
+    "x": 0.95
+   }
+  ]
+ }
+}

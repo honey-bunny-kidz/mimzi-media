@@ -154,11 +154,16 @@ def _row(d, items, cx, cy, cell, sc):
         yield i, it, x
 
 
-def _group(d, obj, n, cx, cy, box, crossed=0):
+def _cell(n, box):
+    cols = 1 if n == 1 else 2 if n <= 4 else 3 if n <= 9 else 4
+    return min(box[0] / cols, box[1] / math.ceil(n / cols), 190)
+
+
+def _group(d, obj, n, cx, cy, box, crossed=0, cell=None):
     """Draw n copies of obj inside a box (w,h) centred at cx,cy; the last `crossed` get a red X."""
     cols = 1 if n == 1 else 2 if n <= 4 else 3 if n <= 9 else 4
     rows = math.ceil(n / cols)
-    cell = min(box[0] / cols, box[1] / rows)
+    cell = min(cell or 1e9, _cell(n, box))
     sc = cell / 300 * 1.05
     for i in range(n):
         r, c = divmod(i, cols)
@@ -200,9 +205,10 @@ def make_card2(pid, h):
         W = 1300
         im, d = _canvas(W, H, _bcol(k + obj))
         if k == "add":
-            _group(d, obj, a, 290, 330, (380, 420))
+            c0 = min(_cell(a, (380, 420)), _cell(b, (380, 420)))
+            _group(d, obj, a, 290, 330, (380, 420), cell=c0)
             _sym(d, 560, 330, "+", 170)
-            _group(d, obj, b, 830, 330, (380, 420))
+            _group(d, obj, b, 830, 330, (380, 420), cell=c0)
             _sym(d, 1090, 330, "=", 170)
             if show:
                 _sym(d, 1190, 330, str(a + b), 160, (235, 70, 80, 255))
@@ -213,8 +219,9 @@ def make_card2(pid, h):
             _group(d, obj, a, W / 2 - 5, 330, (900, 420), crossed=b)
             eq = f"{a} − {b} = {a - b if show else '?'}"
         else:
-            _group(d, obj, a, 330, 360, (480, 480))
-            _group(d, obj, b, 960, 360, (480, 480))
+            c0 = min(_cell(a, (480, 480)), _cell(b, (480, 480)))
+            _group(d, obj, a, 330, 360, (480, 480), cell=c0)
+            _group(d, obj, b, 960, 360, (480, 480), cell=c0)
             d.line([W / 2 - 5, 100, W / 2 - 5, H - 130], fill=(230, 220, 235, 255), width=8)
             eq = None
         if eq:
@@ -278,8 +285,11 @@ def make_card2(pid, h):
             icon(d, "box_open", cx, 460, 1.6) if False else None
             d.rectangle([cx - 125, 425, cx + 125, 590], fill=C(230, 180, 120), outline=OUT, width=10)
         else:
-            icon(d, "table", cx if word != "next to" else cx - 80, 450, 1.6)
-            bx, by = {"on": (cx, 260), "under": (cx, 535), "next to": (cx + 215, 535)}.get(word, (cx, 260))
+            tx = cx if word != "next to" else cx - 80
+            d.rounded_rectangle([tx - 190, 320, tx + 190, 360], 10, fill=C(190, 130, 80), outline=OUT, width=8)
+            for lx in (tx - 160, tx + 135):
+                d.rectangle([lx, 356, lx + 25, 590], fill=C(170, 110, 65), outline=OUT, width=7)
+            bx, by = {"on": (cx, 275), "under": (cx, 545), "next to": (cx + 215, 545)}.get(word, (cx, 260))
             icon(d, "red_ball", bx, by, 0.55)
         _ctext(d, W, 680, word, 110, _bcol(word), 8)
     elif k == "ord":

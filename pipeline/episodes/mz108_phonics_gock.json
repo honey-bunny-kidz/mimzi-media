@@ -1,0 +1,749 @@
+{
+ "title": "Letter Sounds G, O, C, K | Phonics for Toddlers with Mimzi",
+ "scenes": [
+  {
+   "bg": "mz_garden",
+   "cast": [
+    {
+     "id": "mimzi_wave",
+     "x": 0.2
+    },
+    {
+     "id": "ph:G:guh:grapes,gift",
+     "x": 0.52,
+     "pop": true
+    },
+    {
+     "id": "teddy",
+     "x": 0.85
+    }
+   ],
+   "lines": [
+    {
+     "who": "mimzi_wave",
+     "text": "Hi friends! I'm Mimzi, and this is Teddy!"
+    },
+    {
+     "who": "teddy",
+     "text": "Hello, hello!"
+    },
+    {
+     "who": "mimzi_wave",
+     "text": "Today we'll learn the sounds of G, O, C and K. Listen carefully!"
+    }
+   ],
+   "lead": 0.44999999999999996,
+   "tail": 0.65,
+   "banner": "Letter Sounds G, O, C, K"
+  },
+  {
+   "bg": "mz_garden",
+   "cast": [
+    {
+     "id": "mimzi",
+     "x": 0.13
+    },
+    {
+     "id": "ph:G:guh:grapes,gift",
+     "x": 0.52,
+     "pop": true
+    },
+    {
+     "id": "teddy",
+     "x": 0.89
+    }
+   ],
+   "lines": [
+    {
+     "who": "narrator",
+     "text": "This is the letter G.",
+     "pause": 0.5
+    },
+    {
+     "who": "narrator",
+     "text": "G says guh.",
+     "pause": 0.4
+    },
+    {
+     "who": "mimzi",
+     "text": "Guh, guh!"
+    },
+    {
+     "who": "narrator",
+     "text": "Can you say guh?",
+     "pause": 1.6
+    },
+    {
+     "who": "teddy",
+     "text": "Guh!"
+    }
+   ],
+   "lead": 0.5,
+   "tail": 0.65
+  },
+  {
+   "bg": "mz_garden",
+   "cast": [
+    {
+     "id": "mimzi",
+     "x": 0.18
+    },
+    {
+     "id": "w:grapes:grapes",
+     "x": 0.52,
+     "pop": true
+    },
+    {
+     "id": "teddy",
+     "x": 0.85
+    }
+   ],
+   "lines": [
+    {
+     "who": "narrator",
+     "text": "Guh, guh, grapes!",
+     "pause": 0.4
+    },
+    {
+     "who": "mimzi",
+     "text": "Grapes starts with guh!"
+    }
+   ],
+   "lead": 0.44999999999999996,
+   "tail": 0.65
+  },
+  {
+   "bg": "mz_garden",
+   "cast": [
+    {
+     "id": "mimzi",
+     "x": 0.18
+    },
+    {
+     "id": "w:gift:gift",
+     "x": 0.52,
+     "pop": true
+    },
+    {
+     "id": "teddy",
+     "x": 0.85
+    }
+   ],
+   "lines": [
+    {
+     "who": "narrator",
+     "text": "Guh, guh, gift!",
+     "pause": 0.4
+    },
+    {
+     "who": "mimzi",
+     "text": "Gift starts with guh!"
+    }
+   ],
+   "lead": 0.44999999999999996,
+   "tail": 0.65
+  },
+  {
+   "bg": "mz_garden",
+   "cast": [
+    {
+     "id": "mimzi",
+     "x": 0.13
+    },
+    {
+     "id": "ph:O:oh:octopus,orange",
+     "x": 0.52,
+     "pop": true
+    },
+    {
+     "id": "teddy",
+     "x": 0.89
+    }
+   ],
+   "lines": [
+    {
+     "who": "narrator",
+     "text": "This is the letter O.",
+     "pause": 0.5
+    },
+    {
+     "who": "narrator",
+     "text": "O says oh.",
+     "pause": 0.4
+    },
+    {
+     "who": "mimzi",
+     "text": "Oh, oh!"
+    },
+    {
+     "who": "narrator",
+     "text": "Can you say oh?",
+     "pause": 1.6
+    },
+    {
+     "who": "teddy",
+     "text": "Oh!"
+    }
+   ],
+   "lead": 0.5,
+   "tail": 0.65
+  },
+  {
+   "bg": "mz_garden",
+   "cast": [
+    {
+     "id": "mimzi",
+     "x": 0.18
+    },
+    {
+     "id": "w:octopus:octopus",
+     "x": 0.52,
+     "pop": true
+    },
+    {
+     "id": "teddy",
+     "x": 0.85
+    }
+   ],
+   "lines": [
+    {
+     "who": "narrator",
+     "text": "Oh, oh, octopus!",
+     "pause": 0.4
+    },
+    {
+     "who": "mimzi",
+     "text": "Octopus starts with oh!"
+    }
+   ],
+   "lead": 0.44999999999999996,
+   "tail": 0.65
+  },
+  {
+   "bg": "mz_garden",
+   "cast": [
+    {
+     "id": "mimzi",
+     "x": 0.18
+    },
+    {
+     "id": "w:orange:orange",
+     "x": 0.52,
+     "pop": true
+    },
+    {
+     "id": "teddy",
+     "x": 0.85
+    }
+   ],
+   "lines": [
+    {
+     "who": "narrator",
+     "text": "Oh, oh, orange!",
+     "pause": 0.4
+    },
+    {
+     "who": "mimzi",
+     "text": "Orange starts with oh!"
+    }
+   ],
+   "lead": 0.44999999999999996,
+   "tail": 0.65
+  },
+  {
+   "bg": "mz_garden",
+   "cast": [
+    {
+     "id": "mimzi",
+     "x": 0.13
+    },
+    {
+     "id": "ph:C:kuh:cat,car,cup",
+     "x": 0.52,
+     "pop": true
+    },
+    {
+     "id": "teddy",
+     "x": 0.89
+    }
+   ],
+   "lines": [
+    {
+     "who": "narrator",
+     "text": "This is the letter C.",
+     "pause": 0.5
+    },
+    {
+     "who": "narrator",
+     "text": "C says kuh.",
+     "pause": 0.4
+    },
+    {
+     "who": "mimzi",
+     "text": "Kuh, kuh!"
+    },
+    {
+     "who": "narrator",
+     "text": "Can you say kuh?",
+     "pause": 1.6
+    },
+    {
+     "who": "teddy",
+     "text": "Kuh!"
+    }
+   ],
+   "lead": 0.5,
+   "tail": 0.65
+  },
+  {
+   "bg": "mz_garden",
+   "cast": [
+    {
+     "id": "mimzi",
+     "x": 0.18
+    },
+    {
+     "id": "w:cat:cat",
+     "x": 0.52,
+     "pop": true
+    },
+    {
+     "id": "teddy",
+     "x": 0.85
+    }
+   ],
+   "lines": [
+    {
+     "who": "narrator",
+     "text": "Kuh, kuh, cat!",
+     "pause": 0.4
+    },
+    {
+     "who": "mimzi",
+     "text": "Cat starts with kuh!"
+    }
+   ],
+   "lead": 0.44999999999999996,
+   "tail": 0.65
+  },
+  {
+   "bg": "mz_garden",
+   "cast": [
+    {
+     "id": "mimzi",
+     "x": 0.18
+    },
+    {
+     "id": "w:car:car",
+     "x": 0.52,
+     "pop": true
+    },
+    {
+     "id": "teddy",
+     "x": 0.85
+    }
+   ],
+   "lines": [
+    {
+     "who": "narrator",
+     "text": "Kuh, kuh, car!",
+     "pause": 0.4
+    },
+    {
+     "who": "mimzi",
+     "text": "Car starts with kuh!"
+    }
+   ],
+   "lead": 0.44999999999999996,
+   "tail": 0.65
+  },
+  {
+   "bg": "mz_garden",
+   "cast": [
+    {
+     "id": "mimzi",
+     "x": 0.18
+    },
+    {
+     "id": "w:cup:cup",
+     "x": 0.52,
+     "pop": true
+    },
+    {
+     "id": "teddy",
+     "x": 0.85
+    }
+   ],
+   "lines": [
+    {
+     "who": "narrator",
+     "text": "Kuh, kuh, cup!",
+     "pause": 0.4
+    },
+    {
+     "who": "mimzi",
+     "text": "Cup starts with kuh!"
+    }
+   ],
+   "lead": 0.44999999999999996,
+   "tail": 0.65
+  },
+  {
+   "bg": "mz_garden",
+   "cast": [
+    {
+     "id": "mimzi",
+     "x": 0.13
+    },
+    {
+     "id": "ph:K:kuh:kite,key",
+     "x": 0.52,
+     "pop": true
+    },
+    {
+     "id": "teddy",
+     "x": 0.89
+    }
+   ],
+   "lines": [
+    {
+     "who": "narrator",
+     "text": "This is the letter K.",
+     "pause": 0.5
+    },
+    {
+     "who": "narrator",
+     "text": "K says kuh.",
+     "pause": 0.4
+    },
+    {
+     "who": "mimzi",
+     "text": "Kuh, kuh!"
+    },
+    {
+     "who": "narrator",
+     "text": "Can you say kuh?",
+     "pause": 1.6
+    },
+    {
+     "who": "teddy",
+     "text": "Kuh!"
+    }
+   ],
+   "lead": 0.5,
+   "tail": 0.65
+  },
+  {
+   "bg": "mz_garden",
+   "cast": [
+    {
+     "id": "mimzi",
+     "x": 0.18
+    },
+    {
+     "id": "w:kite:kite",
+     "x": 0.52,
+     "pop": true
+    },
+    {
+     "id": "teddy",
+     "x": 0.85
+    }
+   ],
+   "lines": [
+    {
+     "who": "narrator",
+     "text": "Kuh, kuh, kite!",
+     "pause": 0.4
+    },
+    {
+     "who": "mimzi",
+     "text": "Kite starts with kuh!"
+    }
+   ],
+   "lead": 0.44999999999999996,
+   "tail": 0.65
+  },
+  {
+   "bg": "mz_garden",
+   "cast": [
+    {
+     "id": "mimzi",
+     "x": 0.18
+    },
+    {
+     "id": "w:key:key",
+     "x": 0.52,
+     "pop": true
+    },
+    {
+     "id": "teddy",
+     "x": 0.85
+    }
+   ],
+   "lines": [
+    {
+     "who": "narrator",
+     "text": "Kuh, kuh, key!",
+     "pause": 0.4
+    },
+    {
+     "who": "mimzi",
+     "text": "Key starts with kuh!"
+    }
+   ],
+   "lead": 0.44999999999999996,
+   "tail": 0.65
+  },
+  {
+   "bg": "mz_garden",
+   "cast": [
+    {
+     "id": "mimzi_wave",
+     "x": 0.3
+    },
+    {
+     "id": "teddy",
+     "x": 0.7
+    }
+   ],
+   "lines": [
+    {
+     "who": "mimzi_wave",
+     "text": "Now a sound game! Listen and guess!"
+    },
+    {
+     "who": "teddy",
+     "sfx": "clap",
+     "text": "",
+     "dur": 1.0,
+     "pause": 0.3
+    }
+   ],
+   "lead": 0.5,
+   "tail": 0.65
+  },
+  {
+   "bg": "mz_garden",
+   "cast": [
+    {
+     "id": "mimzi",
+     "x": 0.18
+    },
+    {
+     "id": "w:gift:gift",
+     "x": 0.52,
+     "pop": true
+    },
+    {
+     "id": "teddy",
+     "x": 0.85
+    }
+   ],
+   "lines": [
+    {
+     "who": "narrator",
+     "text": "What sound does gift start with?",
+     "pause": 2.4
+    },
+    {
+     "who": "mimzi",
+     "text": "Guh! Gift starts with guh!"
+    },
+    {
+     "who": "teddy",
+     "text": "Yes! Well done!"
+    }
+   ],
+   "lead": 0.5,
+   "tail": 0.65
+  },
+  {
+   "bg": "mz_garden",
+   "cast": [
+    {
+     "id": "mimzi",
+     "x": 0.18
+    },
+    {
+     "id": "w:orange:orange",
+     "x": 0.52,
+     "pop": true
+    },
+    {
+     "id": "teddy",
+     "x": 0.85
+    }
+   ],
+   "lines": [
+    {
+     "who": "narrator",
+     "text": "What sound does orange start with?",
+     "pause": 2.4
+    },
+    {
+     "who": "mimzi",
+     "text": "Oh! Orange starts with oh!"
+    },
+    {
+     "who": "teddy",
+     "text": "That's right!"
+    }
+   ],
+   "lead": 0.5,
+   "tail": 0.65
+  },
+  {
+   "bg": "mz_garden",
+   "cast": [
+    {
+     "id": "mimzi",
+     "x": 0.18
+    },
+    {
+     "id": "w:cup:cup",
+     "x": 0.52,
+     "pop": true
+    },
+    {
+     "id": "teddy",
+     "x": 0.85
+    }
+   ],
+   "lines": [
+    {
+     "who": "narrator",
+     "text": "What sound does cup start with?",
+     "pause": 2.4
+    },
+    {
+     "who": "mimzi",
+     "text": "Kuh! Cup starts with kuh!"
+    },
+    {
+     "who": "teddy",
+     "text": "Great job!"
+    }
+   ],
+   "lead": 0.5,
+   "tail": 0.65
+  },
+  {
+   "bg": "mz_garden",
+   "cast": [
+    {
+     "id": "mimzi",
+     "x": 0.18
+    },
+    {
+     "id": "w:key:key",
+     "x": 0.52,
+     "pop": true
+    },
+    {
+     "id": "teddy",
+     "x": 0.85
+    }
+   ],
+   "lines": [
+    {
+     "who": "narrator",
+     "text": "What sound does key start with?",
+     "pause": 2.4
+    },
+    {
+     "who": "mimzi",
+     "text": "Kuh! Key starts with kuh!"
+    },
+    {
+     "who": "teddy",
+     "text": "You got it!"
+    }
+   ],
+   "lead": 0.5,
+   "tail": 0.65
+  },
+  {
+   "bg": "mz_garden",
+   "cast": [
+    {
+     "id": "mimzi_wave",
+     "x": 0.3
+    },
+    {
+     "id": "teddy",
+     "x": 0.7
+    }
+   ],
+   "lines": [
+    {
+     "who": "narrator",
+     "text": "Let's say all our sounds together!"
+    },
+    {
+     "who": "mimzi_wave",
+     "text": "Guh, oh, kuh, kuh!",
+     "pause": 0.6
+    }
+   ],
+   "lead": 0.5,
+   "tail": 0.65
+  },
+  {
+   "bg": "mz_garden",
+   "cast": [
+    {
+     "id": "mimzi_wave",
+     "x": 0.3
+    },
+    {
+     "id": "teddy",
+     "x": 0.7
+    }
+   ],
+   "lines": [
+    {
+     "who": "mimzi_wave",
+     "text": "We learned so many sounds!"
+    },
+    {
+     "who": "teddy",
+     "text": "Great job, little learner!"
+    },
+    {
+     "who": "narrator",
+     "text": "Share Mimzi with a friend, and subscribe for more learning fun!"
+    },
+    {
+     "who": "mimzi_wave",
+     "text": "Next time, let's guess the shadows! Bye bye!",
+     "pause": 1.0
+    }
+   ],
+   "lead": 0.5,
+   "tail": 0.65,
+   "fade": true
+  }
+ ],
+ "thumbnail": {
+  "text": "G O C K!",
+  "badge": "Letter Sounds",
+  "bg": "mz_garden",
+  "cast": [
+   {
+    "id": "mimzi",
+    "mouth": 2,
+    "x": 0.6
+   },
+   {
+    "id": "ph:G:guh:grapes,gift",
+    "scale": 0.72,
+    "x": 0.86
+   },
+   {
+    "id": "teddy",
+    "x": 0.95
+   }
+  ]
+ }
+}

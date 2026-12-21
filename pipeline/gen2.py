@@ -275,7 +275,9 @@ def ep_logic():
     rounds = [("apple,apple,banana,apple", 2, "the banana", "It's not an apple!"), ("duck,cat,duck,duck", 1, "the cat", "The others are ducks."),
               ("star,star,star,moon", 3, "the moon", "The others are stars."), ("car,car,boat,car", 2, "the boat", "The others are cars."),
               ("fish,dog,dog,dog", 0, "the fish", "The others are dogs."), ("heart,heart,heart,sun", 3, "the sun", "The others are hearts."),
-              ("hat,shoe,hat,hat", 1, "the shoe", "The others are hats.")]
+              ("hat,shoe,hat,hat", 1, "the shoe", "The others are hats."),
+              ("pig,pig,pig,cow", 3, "the cow", "The others are pigs."), ("balloon,kite,balloon,balloon", 1, "the kite", "The others are balloons."),
+              ("tree,tree,sun,tree", 2, "the sun", "The others are trees."), ("cake,cake,cake,egg", 3, "the egg", "The others are cakes.")]
     for i, (g, k, a, why) in enumerate(rounds):
         sc += Q(bg, f"grid:{g}", "Which one is different?", f"It's {a}!", reveal=f"grid:{g}:{k}", i=i, extra=[L(N, why)])
     sc.append(bye(bg, "Next time, let's count from six to ten!", [L(MW, "You found every odd one out!")]))
@@ -286,7 +288,9 @@ def ep_logic():
     sc = [hello(bg, "What Comes Next?", "Patterns repeat again and again. Let's find what comes next!", prop="pat:red,blue,red,blue,red,_")]
     pats = [("red,blue,red,blue,red,_", "blue", "Red, blue, red, blue, red..."), ("apple,banana,apple,banana,_", "apple", "Apple, banana, apple, banana..."),
             ("s-circle,s-star,s-circle,s-star,_", "s-circle", "Circle, star, circle, star..."), ("yellow,yellow,green,yellow,yellow,_", "green", "Yellow, yellow, green, yellow, yellow..."),
-            ("cat,dog,cat,dog,_", "cat", "Cat, dog, cat, dog..."), ("sun,moon,sun,moon,_", "sun", "Sun, moon, sun, moon..."), ("red,red,blue,red,red,_", "blue", "Red, red, blue, red, red...")]
+            ("cat,dog,cat,dog,_", "cat", "Cat, dog, cat, dog..."), ("sun,moon,sun,moon,_", "sun", "Sun, moon, sun, moon..."), ("red,red,blue,red,red,_", "blue", "Red, red, blue, red, red..."),
+            ("s-square,s-heart,s-square,s-heart,_", "s-square", "Square, heart, square, heart..."), ("duck,duck,fish,duck,duck,_", "fish", "Duck, duck, fish, duck, duck..."),
+            ("green,orange,green,orange,_", "green", "Green, orange, green, orange..."), ("star,heart,star,heart,_", "star", "Star, heart, star, heart...")]
     for i, (p, ans, say) in enumerate(pats):
         full = p.replace("_", ans)
         name = ans.replace("s-", "")
